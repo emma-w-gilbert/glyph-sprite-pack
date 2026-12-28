@@ -1,0 +1,9 @@
+*.swp
+.env.*.local
+*.log
+.pytest_cache/
+*.tmp
+.idea/
+node_modules/
+dist/
+.DS_Store
