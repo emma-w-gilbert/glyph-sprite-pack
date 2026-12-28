@@ -1,0 +1,1 @@
+Bundles a directory glob of SVG font subset glyphs into sprite IDs, printing one ID per line. Use -q to silence stdout on success.
